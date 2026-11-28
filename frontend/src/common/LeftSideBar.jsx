@@ -1,4 +1,4 @@
-import { Briefcase, Info, Terminal, UserRound } from "lucide-react";
+import { Info, Terminal, UserRound } from "lucide-react";
 import { NavLink } from "react-router-dom";
 
 const LeftSideBar = () => {
@@ -7,11 +7,6 @@ const LeftSideBar = () => {
       icon: <Terminal size={22} />,
       title: "Projects",
       link: "/",
-    },
-    {
-      icon: <Briefcase size={22} />,
-      title: "Experience",
-      link: "/experience",
     },
     {
       icon: <Info size={22} />,

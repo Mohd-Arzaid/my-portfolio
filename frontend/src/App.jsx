@@ -1,7 +1,6 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "./mainLayout/Layout";
 import Home from "./components/Home";
-import Experience from "./components/Experience";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import ProjectDetail from "./components/ProjectDetail";
@@ -15,10 +14,6 @@ function App() {
         {
           path: "/",
           element: <Home />,
-        },
-        {
-          path: "/experience",
-          element: <Experience />,
         },
         {
           path: "/about",
