@@ -4,7 +4,7 @@ import projectsData from "@/ProjectData/projectsData";
 
 const Home = () => {
   return (
-    <div className="main-layout bg-[#EDEDED] border-2 border-white mb-28">
+    <div className="main-layout bg-[#d8d8d8] border-2 border-white mb-28">
       <main className="p-4">
         <span className="flex text-lg items-center font-bold justify-center gap-2">
           <Star className="fill-current text-black opacity-70" size={18} />
