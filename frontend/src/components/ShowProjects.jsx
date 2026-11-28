@@ -17,7 +17,7 @@ const ShowProjects = ({ projects }) => {
           className="min-w-0 w-full overflow-hidden px-3 py-3 flex flex-col gap-3 shadow-sm bg-[#f9f9f9] rounded-lg border-2 border-white"
         >
           <div
-            className="h-[10rem] bg-cover bg-center rounded-lg shrink-0"
+            className="h-[10rem] md:h-[14rem] lg:h-[16rem] bg-cover bg-top rounded-lg shrink-0"
             style={{ backgroundImage: `url(${project.imageUrl})` }}
           ></div>
 
