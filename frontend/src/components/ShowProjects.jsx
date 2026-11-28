@@ -14,7 +14,7 @@ const ShowProjects = ({ projects }) => {
       {projects.map((project) => (
         <div
           key={project.id}
-          className="min-w-0 w-full overflow-hidden px-3 py-3 flex flex-col gap-4 bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-200"
+          className="min-w-0 w-full overflow-hidden px-3 py-3 flex flex-col gap-4 bg-gray-50 rounded-xl border border-slate-300 shadow-sm hover:shadow-lg transition duration-200"
         >
           <div
             className="h-[10rem] md:h-[14rem] lg:h-[16rem] bg-cover bg-top rounded-lg shrink-0"
@@ -30,7 +30,7 @@ const ShowProjects = ({ projects }) => {
                 <button
                   type="button"
                   onClick={() => handleSourceCode(project.githubCode)}
-                  className="text-gray-700 bg-gray-50 hover:bg-gray-100 rounded-md p-2 transition duration-200 cursor-pointer"
+                  className="text-gray-800 bg-gray-200 hover:bg-gray-300 rounded-md p-2 transition duration-200 cursor-pointer"
                 >
                   <Github size={18} />
                 </button>
@@ -39,7 +39,7 @@ const ShowProjects = ({ projects }) => {
                 <button
                   type="button"
                   onClick={() => handleLiveDemo(project.liveDemo)}
-                  className="text-gray-700 bg-gray-50 hover:bg-gray-100 rounded-md p-2 transition duration-200 cursor-pointer"
+                  className="text-gray-800 bg-gray-200 hover:bg-gray-300 rounded-md p-2 transition duration-200 cursor-pointer"
                 >
                   <ArrowUpRight size={18} />
                 </button>
@@ -47,7 +47,7 @@ const ShowProjects = ({ projects }) => {
             </div>
           </div>
 
-          <div className="text-gray-700 text-sm leading-relaxed">
+          <div className="text-gray-800 text-sm leading-relaxed">
             {project.description}
           </div>
 
@@ -55,7 +55,7 @@ const ShowProjects = ({ projects }) => {
             {project.techStackMobile.map((tech, index) => (
               <span
                 key={index}
-                className="leading-5 text-gray-700 rounded-md text-xs italic bg-gray-50 px-2 py-0.5"
+                className="leading-5 text-gray-800 rounded-md text-xs italic bg-gray-200 px-2 py-0.5"
               >
                 {tech}
               </span>
