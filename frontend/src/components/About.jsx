@@ -4,9 +4,9 @@ import { Link } from "react-router-dom";
 const About = () => {
   return (
     <div className="min-h-screen bg-white">
-      <div className="w-full max-w-[512px] mx-auto p-5 lg:p-0 pb-28">
+      <div className="w-full max-w-[512px] mx-auto px-3 py-2 md:px-4 md:py-3 pb-24">
         <main>
-          <div className="my-8 flex justify-between items-center">
+          <div className="my-6 flex justify-between items-center">
             <h1 className="text-2xl text-neutral-800">About</h1>
           </div>
 

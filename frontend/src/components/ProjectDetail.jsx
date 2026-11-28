@@ -9,7 +9,7 @@ const ProjectDetail = () => {
 
   if (!project) {
     return (
-      <div className="min-h-screen w-full bg-white flex items-center justify-center p-5">
+      <div className="min-h-screen w-full bg-white flex items-center justify-center px-3 py-2 md:px-4 md:py-3">
         <div className="w-full max-w-xl">
           <p className="text-gray-700">Project not found.</p>
           <Link
@@ -24,7 +24,7 @@ const ProjectDetail = () => {
   }
 
   return (
-    <div className="min-h-screen w-full bg-white flex items-center justify-center p-5">
+    <div className="min-h-screen w-full bg-white flex items-center justify-center px-3 py-2 md:px-4 md:py-3">
       <div className="w-full max-w-xl flex flex-col">
         <button
           type="button"

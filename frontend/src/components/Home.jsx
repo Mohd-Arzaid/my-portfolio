@@ -1,50 +1,15 @@
-import { Code2, Github, Mail, Terminal, Twitter } from "lucide-react";
+import { Terminal } from "lucide-react";
 import ShowProjects from "./ShowProjects";
 import projectsData from "@/ProjectData/projectsData";
 
 const Home = () => {
   return (
     <div className="min-h-screen bg-white">
-      <div className="w-full max-w-[512px] mx-auto p-5 lg:p-0 pb-28">
-        <header className="py-4 md:py-8 w-full flex items-center justify-between">
-          <div>
-            <h1 className="text-3xl text-neutral-900 uppercase font-bold tracking-widest">
-              Arzaid
-            </h1>
-          </div>
-
-          <div className="flex items-center gap-2 md:gap-3">
-            <a
-              href="https://github.com/Mohd-Arzaid"
-              target="_blank"
-              rel="noopener noreferrer"
-              className=" text-purple-600 p-1 md:p-1.5 rounded-full flex items-center justify-center text-lg border-2 border-neutral-200"
-            >
-              <Github size={19} />
-            </a>
-            <a
-              href="https://leetcode.com/u/arzaid010103/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className=" text-purple-600 p-1 md:p-1.5 rounded-full flex items-center justify-center text-lg border-2 border-neutral-200"
-            >
-              <Code2 size={19} />
-            </a>
-            <a
-              href="https://x.com/__Arzaid__"
-              target="_blank"
-              rel="noopener noreferrer"
-              className=" text-purple-600 p-1 md:p-1.5 rounded-full flex items-center justify-center text-lg border-2 border-neutral-200"
-            >
-              <Twitter size={19} />
-            </a>
-            <a
-              href="mailto:arzaid010103@gmail.com"
-              className=" text-purple-600 p-1 md:p-1.5 rounded-full flex items-center justify-center text-lg border-2 border-neutral-200"
-            >
-              <Mail size={19} />
-            </a>
-          </div>
+      <div className="w-full max-w-[512px] mx-auto px-3 py-2 md:px-4 md:py-3 pb-24">
+        <header className="py-3 md:py-5 w-full">
+          <h1 className="text-3xl text-neutral-900 uppercase font-bold tracking-widest">
+            Arzaid
+          </h1>
         </header>
 
         <div className="my-4 flex flex-col">
@@ -64,7 +29,7 @@ const Home = () => {
         </div>
 
         <main>
-          <div className="my-8 flex justify-between items-center">
+          <div className="my-6 flex justify-between items-center">
             <h1 className="text-2xl text-neutral-800">Projects</h1>
           </div>
           <ShowProjects projects={projectsData} />
