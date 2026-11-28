@@ -5,14 +5,10 @@ import {
 } from "@radix-ui/react-icons";
 import { Info, MailPlus, Zap } from "lucide-react";
 import { Link } from "react-router-dom";
-import Header from "@/common/Header";
-import LeftSideBar from "@/common/LeftSideBar";
-
 const About = () => {
   return (
-    <div className="min-h-screen bg-white">
-      <div className="w-full max-w-[512px] mx-auto p-5 lg:p-0">
-        <Header />
+    <>
+      <div className="w-full max-w-[512px] mx-auto py-4 md:py-8 pb-28">
         <main>
           <h1 className="text-3xl text-center font-bold tracking-wide">
             Hi. I&apos;m{" "}
@@ -64,7 +60,9 @@ const About = () => {
 
           <div className="flex items-center">
             <div className="aspect-square flex-none h-[14px] overflow-hidden relative w-3.5 will-change-transform bg-blue-500 rounded-full"></div>
-            <span className="text-lg ml-2">Available for new opportunities</span>
+            <span className="text-lg ml-2">
+              Available for new opportunities
+            </span>
           </div>
 
           <div className="flex gap-3 flex-wrap mt-4 mb-4 items-center">
@@ -139,8 +137,7 @@ const About = () => {
           </div>
         </main>
       </div>
-      <LeftSideBar />
-    </div>
+    </>
   );
 };
 

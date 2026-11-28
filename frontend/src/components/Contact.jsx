@@ -1,7 +1,5 @@
 import { useRef, useState } from "react";
 import { MailPlus, Nfc } from "lucide-react";
-import Header from "@/common/Header";
-import LeftSideBar from "@/common/LeftSideBar";
 
 const Contact = () => {
   const [message, setMessage] = useState("");
@@ -26,8 +24,7 @@ const Contact = () => {
 
   return (
     <div className="min-h-screen bg-white">
-      <div className="w-full max-w-[512px] mx-auto p-5 lg:p-0">
-        <Header />
+      <div className="w-full max-w-[512px] mx-auto p-5 lg:p-0 pb-28">
         <div
           className="flex justify-center items-center gap-5 flex-col"
           id="contact"
@@ -97,7 +94,6 @@ const Contact = () => {
           </form>
         </div>
       </div>
-      <LeftSideBar />
     </div>
   );
 };

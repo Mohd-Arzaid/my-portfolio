@@ -1,33 +1,21 @@
-import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import Layout from "./mainLayout/Layout";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./components/Home";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import ProjectDetail from "./components/ProjectDetail";
+import Navbar from "./common/Navbar";
 
 function App() {
-  const appRouter = createBrowserRouter([
-    {
-      path: "/",
-      element: <Layout />,
-    },
-    {
-      path: "/about",
-      element: <About />,
-    },
-    {
-      path: "/contact",
-      element: <Contact />,
-    },
-    {
-      path: "project/:slug",
-      element: <ProjectDetail />,
-    },
-  ]);
-
   return (
-    <div>
-      <RouterProvider router={appRouter}></RouterProvider>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/project/:slug" element={<ProjectDetail />} />
+      </Routes>
+      <Navbar />
+    </BrowserRouter>
   );
 }
 

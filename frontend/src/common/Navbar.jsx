@@ -1,7 +1,13 @@
 import { Info, Terminal, UserRound } from "lucide-react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 
-const LeftSideBar = () => {
+const Navbar = () => {
+  const { pathname } = useLocation();
+
+  if (pathname.startsWith("/project")) {
+    return null;
+  }
+
   const navItems = [
     {
       icon: <Terminal size={22} />,
@@ -45,4 +51,4 @@ const LeftSideBar = () => {
   );
 };
 
-export default LeftSideBar;
+export default Navbar;
