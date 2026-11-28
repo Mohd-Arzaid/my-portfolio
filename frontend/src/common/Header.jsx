@@ -3,7 +3,7 @@ import { Code2, Github, Mail, Terminal, Twitter } from "lucide-react";
 const Header = () => {
   return (
     <>
-      <header className="px-4 py-4 z-10 w-full flex items-center justify-between bg-white">
+      <header className="py-4 z-10 w-full flex items-center justify-between bg-white">
         <div>
           <h1 className="text-3xl uppercase font-bold tracking-widest">
             Arzaid
@@ -45,7 +45,7 @@ const Header = () => {
       </header>
 
       <div className="max-w-[100%] mt-4 mb-5 flex flex-col">
-        <div className="mt-2 mx-6 flex flex-col gap-2">
+        <div className="mt-2 flex flex-col gap-2">
           <span className="text-sm flex items-center mt-1 gap-2 font-medium tracking-widest uppercase">
             <Terminal size={17} className="opacity-70" />
             <span className="opacity-70">Hello World</span>
