@@ -11,25 +11,24 @@ const Home = () => {
             <h1 className="text-2xl text-neutral-800">Mohd Arzaid</h1>
           </div>
 
-          <div className="flex flex-col gap-2">
-            <span className="text-sm text-neutral-600 flex items-center gap-2 font-medium tracking-widest uppercase">
-              <Terminal size={17} className="opacity-70" />
-              <span className="opacity-70">Hello World</span>
-            </span>
+          <span className="text-sm text-neutral-600 flex items-center gap-2 font-medium tracking-widest uppercase">
+            <Terminal size={17} className="opacity-70" />
+            <span className="opacity-70">Hello World</span>
+          </span>
 
-            <p className="text-neutral-800 opacity-80 text-lg font-medium mb-2">
-              I&apos;m Arzaid, living in India. I love to code and develop{" "}
-              <span className="text-blue-800">
-                Full-stack websites/ applications.
-              </span>
-            </p>
-          </div>
+          <p className="mt-3 text-neutral-800 opacity-80 text-lg font-medium">
+            I&apos;m Arzaid, living in India. I love to code and develop{" "}
+            <span className="text-blue-800">
+              Full-stack websites/ applications.
+            </span>
+          </p>
 
           <div className="my-6 flex justify-between items-center">
             <h1 className="text-2xl text-neutral-800">Projects</h1>
           </div>
           <ShowProjects projects={projectsData} />
         </main>
+        <div className="h-24 shrink-0" aria-hidden="true" />
       </div>
     </div>
   );
