@@ -4,6 +4,7 @@ import Home from "./components/Home";
 import Experience from "./components/Experience";
 import About from "./components/About";
 import Contact from "./components/Contact";
+import ProjectDetail from "./components/ProjectDetail";
 
 function App() {
   const appRouter = createBrowserRouter([
@@ -28,6 +29,10 @@ function App() {
           element: <Contact />,
         },
       ],
+    },
+    {
+      path: "project/:slug",
+      element: <ProjectDetail />,
     },
   ]);
 

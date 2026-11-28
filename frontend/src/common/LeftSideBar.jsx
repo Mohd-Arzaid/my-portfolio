@@ -30,7 +30,7 @@ const LeftSideBar = () => {
       className="fixed z-50 left-0 right-0 flex justify-center w-full"
       style={{ bottom: "max(1.5rem, env(safe-area-inset-bottom))" }}
     >
-      <div className="border-black/10 flex gap-1 items-center w-[90%] max-w-xl justify-between p-1.5 bg-black/20 backdrop-blur-lg border-2 rounded-full">
+      <div className="border-black/10 flex gap-1 items-center w-[90%] max-w-[512px] justify-between p-1.5 bg-black/20 backdrop-blur-lg border-2 rounded-full">
         {navItems.map((item) => (
           <NavLink
             key={item.link}

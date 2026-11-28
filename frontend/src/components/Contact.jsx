@@ -23,7 +23,7 @@ const Contact = () => {
   };
 
   return (
-    <div className="main-layout bg-[#EDEDED] border-2 border-white pb-32">
+    <div className="main-layout bg-white border-2 border-white pb-32">
       <div
         className="flex justify-center m-5 items-center gap-5 flex-col"
         id="contact"

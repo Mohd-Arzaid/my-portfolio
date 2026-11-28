@@ -1,69 +1,30 @@
-import { Github, ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ChevronRight } from "lucide-react";
 
 const ShowProjects = ({ projects }) => {
-  const handleLiveDemo = (url) => {
-    if (url) window.open(url, "_blank");
-  };
-
-  const handleSourceCode = (url) => {
-    if (url) window.open(url, "_blank");
-  };
-
   return (
-    <>
+    <div className="flex flex-col">
       {projects.map((project) => (
-        <div
+        <Link
           key={project.id}
-          className="min-w-0 w-full overflow-hidden px-3 py-3 flex flex-col gap-4 bg-gray-50 rounded-xl border border-slate-300 shadow-sm hover:shadow-lg transition duration-200"
+          to={`/project/${project.slug}`}
+          className="group"
         >
-          <div
-            className="h-[10rem] md:h-[14rem] lg:h-[16rem] bg-cover bg-top rounded-lg shrink-0"
-            style={{ backgroundImage: `url(${project.imageUrl})` }}
-          ></div>
-
-          <div className="flex items-center justify-between gap-2 min-w-0">
-            <h4 className="font-bold text-xl truncate min-w-0">
-              {project.title}
-            </h4>
-            <div className="flex gap-2 shrink-0">
-              {project.githubCode && (
-                <button
-                  type="button"
-                  onClick={() => handleSourceCode(project.githubCode)}
-                  className="text-gray-800 bg-gray-200 hover:bg-gray-300 rounded-md p-2 transition duration-200 cursor-pointer"
-                >
-                  <Github size={18} />
-                </button>
-              )}
-              {project.liveDemo && (
-                <button
-                  type="button"
-                  onClick={() => handleLiveDemo(project.liveDemo)}
-                  className="text-gray-800 bg-gray-200 hover:bg-gray-300 rounded-md p-2 transition duration-200 cursor-pointer"
-                >
-                  <ArrowUpRight size={18} />
-                </button>
-              )}
+          <article className="flex flex-row gap-0 items-center justify-between lg:justify-center mt-3 mb-3 w-full">
+            <div className="flex flex-col justify-start opacity-100 flex-none shrink-0 h-auto relative whitespace-pre w-auto mr-3">
+              <h1 className="text-lg font-medium leading-[1.3em] text-left text-gray-600 group-hover:text-gray-900">
+                {project.title}
+              </h1>
             </div>
-          </div>
-
-          <div className="text-gray-800 text-sm leading-relaxed">
-            {project.description}
-          </div>
-
-          <div className="flex flex-wrap gap-2 pt-1">
-            {project.techStackMobile.map((tech, index) => (
-              <span
-                key={index}
-                className="leading-5 text-gray-800 rounded-md text-xs italic bg-gray-200 px-2 py-0.5"
-              >
-                {tech}
-              </span>
-            ))}
-          </div>
-        </div>
+            <div className="w-full mr-2 border-y border-gray-400 transition duration-[110ms] opacity-80 group-hover:border-gray-900"></div>
+            <ChevronRight
+              className="text-gray-500 transition-all duration-[110ms] group-hover:text-gray-900 h-4 w-4 shrink-0"
+              size={20}
+            />
+          </article>
+        </Link>
       ))}
-    </>
+    </div>
   );
 };
 

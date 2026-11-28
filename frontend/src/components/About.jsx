@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const About = () => {
   return (
-    <div className="main-layout bg-[#EDEDED] border-2 border-white pb-32">
+    <div className="main-layout bg-white border-2 border-white pb-32">
       <main className="m-5">
         <h1 className="text-3xl text-center font-bold tracking-wide">
           Hi. I&apos;m{" "}

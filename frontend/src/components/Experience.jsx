@@ -16,7 +16,7 @@ function Step({ children }) {
 
 const Experience = () => {
   return (
-    <div className="main-layout bg-[#EDEDED] border-2 border-white pb-32">
+    <div className="main-layout bg-white border-2 border-white pb-32">
       <main className="m-5">
         <span className="flex text-lg items-center font-bold gap-2 mb-6">
           <Briefcase

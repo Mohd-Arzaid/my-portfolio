@@ -3,7 +3,7 @@ import { Code2, Github, Mail, Terminal, Twitter } from "lucide-react";
 const Header = () => {
   return (
     <>
-      <header className="px-4 py-4 z-10 w-full flex items-center justify-between bg-[#f9f9f9]">
+      <header className="px-4 py-4 z-10 w-full flex items-center justify-between bg-white">
         <div>
           <h1 className="text-3xl uppercase font-bold tracking-widest">
             Arzaid

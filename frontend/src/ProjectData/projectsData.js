@@ -1,6 +1,7 @@
 const projectsData = [
   {
     id: 1,
+    slug: "job-portal",
     title: "Job Portal Website",
     description:
       "A full-stack job portal for students to find and apply to roles, and for recruiters to post jobs and manage applications.",
@@ -13,6 +14,7 @@ const projectsData = [
   },
   {
     id: 2,
+    slug: "studynotion",
     title: "StudyNotion",
     description:
       "An EdTech platform where instructors publish courses, students learn with video lectures, and Razorpay payments.",
@@ -25,6 +27,7 @@ const projectsData = [
   },
   {
     id: 3,
+    slug: "food-app",
     title: "Food App",
     description:
       "A responsive food ordering website with advanced search, Stripe payment integration.",
@@ -37,6 +40,7 @@ const projectsData = [
   },
   {
     id: 4,
+    slug: "typing-hub",
     title: "Typing Hub",
     description:
       "Practice typing with live stats and themes. Sign in to save results and track progress over time.",
