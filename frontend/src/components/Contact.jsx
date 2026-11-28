@@ -25,18 +25,15 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-white">
       <div className="w-full max-w-[512px] mx-auto p-5 lg:p-0 pb-28">
-        <div
-          className="flex justify-center items-center gap-5 flex-col"
-          id="contact"
-        >
-          <h1 className="capitalize font-bold text-3xl relative tracking-wide">
-            Contact Me{" "}
-            <span className="text-6xl animate-pulse absolute bottom-0">.</span>
-          </h1>
-          <span className="font-normal text-sm text-center px-2">
+        <main id="contact">
+          <div className="my-8 flex justify-between items-center">
+            <h1 className="text-2xl text-neutral-800">Contact</h1>
+          </div>
+
+          <p className="text-neutral-600 text-base leading-relaxed">
             Shoot me an email if you want to connect! You can also find me on{" "}
             <a
-              className="text-blue-500 font-bold"
+              className="text-blue-800 font-medium"
               href="https://x.com/__Arzaid__"
               target="_blank"
               rel="noopener noreferrer"
@@ -44,17 +41,19 @@ const Contact = () => {
               Twitter
             </a>{" "}
             if that&apos;s more your speed.
-          </span>
+          </p>
+
           <a
             href="mailto:arzaid010103@gmail.com?body=Hello"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 text-base font-medium break-all"
+            className="mt-3 flex items-center gap-2 text-base font-medium text-neutral-800 break-all"
           >
-            <MailPlus className="shrink-0" /> arzaid010103@gmail.com
+            <MailPlus className="shrink-0" size={18} /> arzaid010103@gmail.com
           </a>
+
           <form
-            className="flex flex-col w-full gap-4"
+            className="flex flex-col w-full gap-4 mt-8"
             autoComplete="off"
             ref={form}
             onSubmit={handleSubmit}
@@ -92,7 +91,8 @@ const Contact = () => {
               Contact
             </button>
           </form>
-        </div>
+        </main>
+        <div className="h-24 shrink-0" aria-hidden="true" />
       </div>
     </div>
   );
