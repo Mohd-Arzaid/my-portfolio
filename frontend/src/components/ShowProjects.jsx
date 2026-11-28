@@ -53,7 +53,7 @@ const ShowProjects = ({ projects }) => {
             {project.techStackMobile.map((tech, index) => (
               <span
                 key={index}
-                className="inline-block transition duration-300 text-black ease-in-out bg-[#dad3d3] hover:bg-[#b4a0a0] text-sm rounded-md px-2 py-1"
+                className="leading-5 text-gray-700 rounded-md text-xs italic bg-gray-200 px-2"
               >
                 {tech}
               </span>
