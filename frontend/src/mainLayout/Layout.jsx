@@ -1,13 +1,13 @@
 import Header from "@/common/Header";
 import LeftSideBar from "@/common/LeftSideBar";
-import { Outlet } from "react-router-dom";
+import Home from "@/components/Home";
 
 const Layout = () => {
   return (
     <div className="min-h-screen bg-white">
       <div className="w-full max-w-[512px] mx-auto p-5 lg:p-0">
         <Header />
-        <Outlet />
+        <Home />
       </div>
       <LeftSideBar />
     </div>
