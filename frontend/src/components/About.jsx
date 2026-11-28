@@ -95,16 +95,16 @@ const About = () => {
             . Open to freelance projects and collaborations.
           </p>
 
-          <div className="flex flex-row justify-center items-center gap-4 mt-7">
+          <div className="flex flex-col items-stretch gap-4 mt-7 w-full">
             <Link
               to="/contact"
-              className="loadmorebtn !w-auto flex-1 flex justify-center items-center"
+              className="loadmorebtn !w-full !max-w-none flex justify-center items-center"
             >
               Leave A Message
             </Link>
             <Link
               to="/"
-              className="loadmorebtn !w-auto flex-1 flex justify-center items-center"
+              className="loadmorebtn !w-full !max-w-none flex justify-center items-center"
             >
               Visit Projects
             </Link>
