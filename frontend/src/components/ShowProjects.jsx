@@ -1,4 +1,4 @@
-import { Code2, TrendingUp } from "lucide-react";
+import { Github, ArrowUpRight } from "lucide-react";
 
 const ShowProjects = ({ projects }) => {
   const handleLiveDemo = (url) => {
@@ -14,7 +14,7 @@ const ShowProjects = ({ projects }) => {
       {projects.map((project) => (
         <div
           key={project.id}
-          className="min-w-0 w-full overflow-hidden px-3 py-3 flex flex-col gap-3 shadow-sm bg-[#f9f9f9] rounded-lg border-2 border-white"
+          className="min-w-0 w-full overflow-hidden px-3 py-3 flex flex-col gap-4 bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-200"
         >
           <div
             className="h-[10rem] md:h-[14rem] lg:h-[16rem] bg-cover bg-top rounded-lg shrink-0"
@@ -30,30 +30,32 @@ const ShowProjects = ({ projects }) => {
                 <button
                   type="button"
                   onClick={() => handleSourceCode(project.githubCode)}
-                  className="transition duration-300 text-black ease-in-out bg-[#dad3d3] hover:bg-[#b4a0a0] rounded-md px-3 py-2 cursor-pointer"
+                  className="text-gray-700 bg-gray-50 hover:bg-gray-100 rounded-md p-2 transition duration-200 cursor-pointer"
                 >
-                  <Code2 size={18} />
+                  <Github size={18} />
                 </button>
               )}
               {project.liveDemo && (
                 <button
                   type="button"
                   onClick={() => handleLiveDemo(project.liveDemo)}
-                  className="transition duration-300 text-black ease-in-out bg-[#dad3d3] hover:bg-[#b4a0a0] rounded-md px-3 py-2 cursor-pointer"
+                  className="text-gray-700 bg-gray-50 hover:bg-gray-100 rounded-md p-2 transition duration-200 cursor-pointer"
                 >
-                  <TrendingUp size={18} />
+                  <ArrowUpRight size={18} />
                 </button>
               )}
             </div>
           </div>
 
-          <div className="text-gray-700 text-sm">{project.description}</div>
+          <div className="text-gray-700 text-sm leading-relaxed">
+            {project.description}
+          </div>
 
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-2 pt-1">
             {project.techStackMobile.map((tech, index) => (
               <span
                 key={index}
-                className="leading-5 text-gray-700 rounded-md text-xs italic bg-gray-200 px-2"
+                className="leading-5 text-gray-700 rounded-md text-xs italic bg-gray-50 px-2 py-0.5"
               >
                 {tech}
               </span>
