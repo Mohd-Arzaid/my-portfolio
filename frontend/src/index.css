@@ -2,7 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-
 html,
 body,
 #root {
@@ -12,14 +11,14 @@ body,
 html,
 body {
   background-color: #ffffff;
+  min-height: 100%;
   overflow-x: hidden;
-  height: 100%;
+  overflow-y: auto;
 }
 
 #root {
-  height: 100%;
+  min-height: 100%;
 }
-
 
 .main-layout::-webkit-scrollbar {
   width: 0;
@@ -53,9 +52,6 @@ body {
   visibility: visible;
 }
 
-
-
-
 @layer base {
   :root {
     --background: 0 0% 100%;
@@ -82,7 +78,7 @@ body {
     --chart-3: 197 37% 24%;
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
-    --radius: 0.5rem
+    --radius: 0.5rem;
   }
   .dark {
     --background: 222.2 84% 4.9%;
@@ -108,7 +104,7 @@ body {
     --chart-2: 160 60% 45%;
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%
+    --chart-5: 340 75% 55%;
   }
 }
 @layer base {
@@ -130,10 +126,10 @@ body {
 }
 
 .boxshadowbtn:hover {
-    box-shadow: none;
-    transform: translateY(4px) !important;
-    transition: all ease-in 0.2s;
-    opacity: 1 !important;
+  box-shadow: none;
+  transform: translateY(4px) !important;
+  transition: all ease-in 0.2s;
+  opacity: 1 !important;
 }
 
 .loadmorebtn {
