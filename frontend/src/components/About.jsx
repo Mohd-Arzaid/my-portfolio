@@ -1,4 +1,8 @@
-import { GitHubLogoIcon, InstagramLogoIcon, TwitterLogoIcon } from "@radix-ui/react-icons";
+import {
+  GitHubLogoIcon,
+  InstagramLogoIcon,
+  TwitterLogoIcon,
+} from "@radix-ui/react-icons";
 import { Info, MailPlus, Zap } from "lucide-react";
 import { Link } from "react-router-dom";
 
