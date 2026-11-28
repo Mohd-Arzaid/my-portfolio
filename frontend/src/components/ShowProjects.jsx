@@ -3,14 +3,14 @@ import { ChevronRight } from "lucide-react";
 
 const ShowProjects = ({ projects }) => {
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col gap-6">
       {projects.map((project) => (
         <Link
           key={project.id}
           to={`/project/${project.slug}`}
           className="group"
         >
-          <article className="flex flex-row gap-0 items-center justify-between lg:justify-center mt-3 mb-3 w-full">
+          <article className="flex flex-row gap-0 items-center justify-between lg:justify-center w-full">
             <div className="flex flex-col justify-start opacity-100 flex-none shrink-0 h-auto relative whitespace-pre w-auto mr-3">
               <h1 className="text-lg font-medium leading-[1.3em] text-left text-neutral-600 group-hover:text-neutral-800">
                 {project.title}
