@@ -1,7 +1,7 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "./mainLayout/Layout";
 import Home from "./components/Home";
-
+import Experience from "./components/Experience";
 import About from "./components/About";
 import Contact from "./components/Contact";
 
@@ -10,10 +10,14 @@ function App() {
     {
       path: "/",
       element: <Layout />,
-      children:[
+      children: [
         {
           path: "/",
           element: <Home />,
+        },
+        {
+          path: "/experience",
+          element: <Experience />,
         },
         {
           path: "/about",
@@ -23,7 +27,7 @@ function App() {
           path: "/contact",
           element: <Contact />,
         },
-      ]
+      ],
     },
   ]);
 

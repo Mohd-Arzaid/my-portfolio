@@ -19,7 +19,7 @@ const RightSideBar = () => {
     },
   ];
   return (
-    <div className="w-[20rem] mt-1  flex flex-col">
+    <div className="w-72 shrink-0 mt-1 h-full overflow-y-auto flex flex-col">
       <div
         className="px-2 py-4 mx-4 flex items-center gap-5 bg-[#E6E6E6]/20 rounded-[0.8rem]
         hover:bg-[#E6E6E6]/50 transition duration-300 ease-in-out cursor-pointer border-2 border-transparent hover:border-2 hover:border-white"
