@@ -64,7 +64,7 @@ const Home = () => {
               <Mail size={19} />
             </a>
             <a
-              href="https://instagram.com/arzaid._.xd"
+              href="https://www.instagram.com/_arzaid_/"
               target="_blank"
               rel="noopener noreferrer"
               className={socialClass}
